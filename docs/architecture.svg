@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .box { rx: 12; ry: 12; stroke-width: 1.5; }
+      .title { font-weight: 700; font-size: 15px; fill: #0f172a; }
+      .sub { font-size: 12px; fill: #334155; }
+      .small { font-size: 11px; fill: #64748b; }
+      .edge { stroke: #475569; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .elabel { font-size: 11px; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1180" height="640" fill="#f8fafc"/>
+  <text x="30" y="38" font-size="22" font-weight="700" fill="#0f172a">invoice-extract-api — architecture</text>
+  <text x="30" y="60" font-size="13" fill="#64748b">Upload returns 202 immediately; OCR + LLM extraction happen asynchronously in a Celery worker.</text>
+
+  <!-- Client -->
+  <rect x="30" y="100" width="180" height="110" class="box" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="46" y="128" class="title">Client</text>
+  <text x="46" y="150" class="sub">POST /auth/register, /auth/token</text>
+  <text x="46" y="168" class="sub">POST /invoices (multipart)</text>
+  <text x="46" y="186" class="sub">GET /invoices/{id} · /review</text>
+
+  <!-- FastAPI -->
+  <rect x="290" y="90" width="250" height="140" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="306" y="118" class="title">FastAPI (API container)</text>
+  <text x="306" y="140" class="sub">JWT auth (Argon2 + HS256)</text>
+  <text x="306" y="158" class="sub">Redis rate limiting · CORS</text>
+  <text x="306" y="176" class="sub">Magic-byte validation, size cap</text>
+  <text x="306" y="194" class="sub">Alembic migrations on start</text>
+  <text x="306" y="212" class="sub">OpenAPI docs at /docs</text>
+
+  <!-- S3 -->
+  <rect x="620" y="90" width="230" height="110" class="box" fill="#fef3c7" stroke="#d97706"/>
+  <text x="636" y="118" class="title">Object storage</text>
+  <text x="636" y="140" class="sub">S3 (AWS) / s3mock (local)</text>
+  <text x="636" y="158" class="sub">invoices/{id}/{uuid}.{ext}</text>
+  <text x="636" y="176" class="sub">presigned download URLs</text>
+
+  <!-- Postgres -->
+  <rect x="620" y="250" width="230" height="110" class="box" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="636" y="278" class="title">PostgreSQL 16</text>
+  <text x="636" y="300" class="sub">users · invoices</text>
+  <text x="636" y="318" class="sub">status, ocr_text, extraction JSON,</text>
+  <text x="636" y="336" class="sub">validation JSON, review fields</text>
+
+  <!-- Redis -->
+  <rect x="920" y="90" width="220" height="235" class="box" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="936" y="118" class="title">Redis 7</text>
+  <text x="936" y="142" class="sub">• fixed-window rate limits</text>
+  <text x="936" y="164" class="sub">• Celery broker</text>
+  <text x="936" y="186" class="sub">• Celery result backend</text>
+  <text x="960" y="230" class="small">fail-open for rate limiting:</text>
+  <text x="960" y="246" class="small">a Redis outage must not take</text>
+  <text x="960" y="262" class="small">the API down.</text>
+
+  <!-- Worker -->
+  <rect x="290" y="310" width="250" height="285" class="box" fill="#fce7f3" stroke="#be185d"/>
+  <text x="306" y="338" class="title">Celery worker (queue: invoices)</text>
+  <text x="306" y="364" class="sub">1. Download original from S3</text>
+  <text x="306" y="386" class="sub">2. OCR: PDF→PDFium render or image;</text>
+  <text x="322" y="404" class="sub">grayscale, upscale, adaptive threshold;</text>
+  <text x="322" y="422" class="sub">Tesseract eng+kor (+word confidence)</text>
+  <text x="306" y="446" class="sub">3. LLM JSON mode → Pydantic schema</text>
+  <text x="306" y="468" class="sub">4. Deterministic checks:</text>
+  <text x="322" y="486" class="sub">totals, subtotal, line math, dates,</text>
+  <text x="322" y="504" class="sub">low OCR / low field confidence</text>
+  <text x="306" y="530" class="sub">5. completed | needs_review | failed</text>
+  <text x="306" y="552" class="sub">6. retries (3×, backoff) for 429/5xx/storage</text>
+  <text x="306" y="578" class="small">LLM_PROVIDER=mock → regex baseline</text>
+
+  <!-- Edges -->
+  <path d="M210 135 H282" class="edge"/>
+  <text x="214" y="126" class="elabel">HTTPS</text>
+  <path d="M540 140 H612" class="edge"/>
+  <text x="545" y="132" class="elabel">put / presign</text>
+  <path d="M470 230 V302" class="edge"/>
+  <text x="478" y="262" class="elabel">.delay(invoice_id)</text>
+  <path d="M540 420 H612" class="edge"/>
+  <text x="545" y="410" class="elabel">read/write job</text>
+  <path d="M850 305 H912" class="edge" style="display:none"/>
+  <path d="M850 370 C900 370 890 330 930 330" class="edge"/>
+  <text x="858" y="392" class="elabel">broker / backend</text>
+  <path d="M620 470 H548" class="edge"/>
+  <text x="556" y="460" class="elabel">fetch bytes</text>
+  <path d="M620 480 H548" class="edge" style="display:none"/>
+  <path d="M30 180 C150 180 180 500 282 500" class="edge" stroke-dasharray="6 5"/>
+  <text x="38" y="470" class="elabel">poll status / review</text>
+  <rect x="30" y="540" width="180" height="64" class="box" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="562" class="sub" font-weight="600">One command:</text>
+  <text x="44" y="580" class="small">docker compose up --build -d</text>
+  <text x="44" y="595" class="small">api :8010 · pg :5433 · redis :6381</text>
+</svg>

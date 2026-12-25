@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Tesseract (English + Korean)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng tesseract-ocr-kor
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run test suite
+        run: pytest -q
+
+      - name: Offline evaluation smoke check (mock LLM + regex baseline, no API key)
+        env:
+          LLM_PROVIDER: mock
+        run: |
+          python -m scripts.make_synthetic --count 20 --out data/synthetic
+          python -m scripts.evaluate --dataset synthetic --limit 20 --offline --out docs/results/ci_synthetic_eval.json
+
+      - name: Online extraction evaluation (runs when LLM_API_KEY secret is configured)
+        env:
+          LLM_PROVIDER: openai
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'openai/gpt-oss-120b' }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://api.groq.com/openai/v1' }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "LLM_API_KEY secret not set; skipping online evaluation."
+            exit 0
+          fi
+          python -m scripts.evaluate --dataset synthetic --limit 30 --out docs/results/ci_llm_eval.json

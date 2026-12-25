@@ -1,0 +1,102 @@
+name: invoice-extract-api
+
+x-app-env: &app-env
+  DATABASE_URL: postgresql+psycopg://invoice:invoice@postgres:5432/invoice
+  REDIS_URL: redis://redis:6379/0
+  STORAGE_BACKEND: s3
+  S3_ENDPOINT_URL: http://s3mock:9090
+  S3_PUBLIC_ENDPOINT_URL: http://localhost:9000
+  S3_BUCKET: invoices
+  S3_ACCESS_KEY: minioadmin
+  S3_SECRET_KEY: minioadmin
+  S3_REGION: us-east-1
+  TESSERACT_CMD: /usr/bin/tesseract
+  TESSDATA_PREFIX: ""
+  OCR_LANG: eng+kor
+  LLM_PROVIDER: ${LLM_PROVIDER:-openai}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+  LLM_MODEL: ${LLM_MODEL:-openai/gpt-oss-120b}
+  LLM_BASE_URL: ${LLM_BASE_URL:-https://api.groq.com/openai/v1}
+  CORS_ORIGINS: http://localhost:3000,http://localhost:3001
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: invoice-postgres
+    environment:
+      POSTGRES_USER: invoice
+      POSTGRES_PASSWORD: invoice
+      POSTGRES_DB: invoice
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invoice -d invoice"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    container_name: invoice-redis
+    ports:
+      - "6381:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  s3mock:
+    # S3-compatible object store for local development (the AWS API is identical; set S3_ENDPOINT_URL="" on AWS).
+    image: adobe/s3mock:latest
+    container_name: invoice-s3mock
+    environment:
+      initialBuckets: invoices
+    ports:
+      - "9000:9090"
+
+  api:
+    build: .
+    container_name: invoice-api
+    env_file:
+      - .env
+    environment:
+      <<: *app-env
+    ports:
+      - "8010:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      s3mock:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    restart: unless-stopped
+
+  worker:
+    build: .
+    container_name: invoice-worker
+    env_file:
+      - .env
+    environment:
+      <<: *app-env
+    command: ["celery", "-A", "app.celery_app.celery_app", "worker", "-Q", "invoices", "--loglevel=INFO", "--concurrency=2"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      s3mock:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  pgdata:

@@ -1,0 +1,3938 @@
+{
+ "dataset": "cord",
+ "limit": 100,
+ "provider": "mock",
+ "model": "mock-heuristic",
+ "generated_at": "2026-12-25T07:21:35.261174+00:00",
+ "wall_seconds": 674.8,
+ "summary": {
+  "n_receipts": 100,
+  "n_completed": 100,
+  "schema_valid_rate": 1.0,
+  "field_accuracy": 0.0679,
+  "total_accuracy": 0.1224,
+  "currency_accuracy": 0.01,
+  "item_count_accuracy": 0.13,
+  "item_price_f1": 0.0729,
+  "item_description_f1": 0.004,
+  "needs_review_rate": 1.0,
+  "arith_check_pass_rate": 0.75,
+  "mean_ocr_confidence": 38.5685,
+  "latency_ms_mean": 6747.1,
+  "latency_ms_p50": 3001.5,
+  "latency_ms_p95": 27384
+ },
+ "receipts": [
+  {
+   "id": "cord-0000",
+   "ok": true,
+   "latency_ms": 1195,
+   "ocr_confidence": 58.05,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 45.0,
+    "currency": null,
+    "vendor_name": "YY) Nap eee",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0001",
+   "ok": true,
+   "latency_ms": 3600,
+   "ocr_confidence": 28.66,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "Mpa 으으으 5995 죄 FE on a a oe ere eee",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0002",
+   "ok": true,
+   "latency_ms": 2258,
+   "ocr_confidence": 49.54,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 20.0,
+    "currency": null,
+    "vendor_name": "tive “|",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0003",
+   "ok": true,
+   "latency_ms": 41322,
+   "ocr_confidence": 23.42,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "HAND Cons RCN re: aay edi: Sin",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0004",
+   "ok": true,
+   "latency_ms": 3764,
+   "ocr_confidence": 35.6,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "PE ue 2 py ES As esata",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0005",
+   "ok": true,
+   "latency_ms": 10202,
+   "ocr_confidence": 29.33,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": "' ey a, eee Paid “gets oe 어조 020 pee 시아 수",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0006",
+   "ok": true,
+   "latency_ms": 2028,
+   "ocr_confidence": 39.89,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 123.0,
+    "currency": null,
+    "vendor_name": "Th y Se 10 1",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0007",
+   "ok": true,
+   "latency_ms": 3071,
+   "ocr_confidence": 35.45,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "주",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0008",
+   "ok": true,
+   "latency_ms": 3939,
+   "ocr_confidence": 32.29,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 20.0,
+    "currency": "USD",
+    "vendor_name": "ASR PRC eT Ba hoes oie",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0009",
+   "ok": true,
+   "latency_ms": 8634,
+   "ocr_confidence": 25.88,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "at ep. “hae aon . 동 들 OS RELI 가을, 대시 이 허이 - = 님",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0010",
+   "ok": true,
+   "latency_ms": 2666,
+   "ocr_confidence": 39.62,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "oe i | ta ~",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0011",
+   "ok": true,
+   "latency_ms": 1839,
+   "ocr_confidence": 61.5,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "| “9 9 1",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0012",
+   "ok": true,
+   "latency_ms": 4835,
+   "ocr_confidence": 33.53,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "an ae} a Wye wt",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0013",
+   "ok": true,
+   "latency_ms": 2403,
+   "ocr_confidence": 46.23,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 45500.0,
+    "currency": null,
+    "vendor_name": "no pinata coe pi nt oc nicanieenanteid 0\"",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0014",
+   "ok": true,
+   "latency_ms": 9221,
+   "ocr_confidence": 32.35,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "; = ani 인 . .",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0015",
+   "ok": true,
+   "latency_ms": 2509,
+   "ocr_confidence": 41.97,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "oe woe CL 4. 가 ge 건 iia ane “6 E Ss ~ 이 “~",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0016",
+   "ok": true,
+   "latency_ms": 13600,
+   "ocr_confidence": 31.33,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "을 “oN 나 pote, aM Pele 과 때 aa he a 0 베이 이 사아 BA eo 대 0 ryt ase at 비나 ye ae Wee 고 oa eh TE e a . 으르 age coe 그 거요 이 이 He Fe",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0017",
+   "ok": true,
+   "latency_ms": 31453,
+   "ocr_confidence": 18.02,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "DOA RC RIES BRON REELING OR Ste ARE SRN 5 RUA GMCS ERS eM CEES Oe i ane",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0018",
+   "ok": true,
+   "latency_ms": 1056,
+   "ocr_confidence": 60.55,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "meme em 뼈아 시네",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0019",
+   "ok": true,
+   "latency_ms": 1534,
+   "ocr_confidence": 55.89,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 42.0,
+    "currency": null,
+    "vendor_name": "i oY rr",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0020",
+   "ok": true,
+   "latency_ms": 27384,
+   "ocr_confidence": 19.97,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "그 CEE |“ eOTOS HOA 구시 ONT) La 두는 NCS.” «EMRE | Tn es Metal Seta aA =. Hea 7 saad 201 ~ Me el Pe ae RR a te OE 2 ee OE WE",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0021",
+   "ok": true,
+   "latency_ms": 1736,
+   "ocr_confidence": 63.98,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "4 1 Mango Lemon Tea Rp29,090 Rr\"",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0022",
+   "ok": true,
+   "latency_ms": 1738,
+   "ocr_confidence": 43.96,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 239090.0,
+    "currency": null,
+    "vendor_name": "~ 1 RecVelvet Nutella 289,039 ;",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0023",
+   "ok": true,
+   "latency_ms": 3566,
+   "ocr_confidence": 31.51,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "7 tee wee soe os 1. . ~. oa a, nary oe > 때 ~",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0024",
+   "ok": true,
+   "latency_ms": 5412,
+   "ocr_confidence": 32.15,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items[0].amount",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_item_math",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "Bo ee he Say 8 eh I Oa tine) er A Bing",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.2857,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0571,
+   "extras": {},
+   "n_expected_items": 6,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0025",
+   "ok": true,
+   "latency_ms": 12630,
+   "ocr_confidence": 28.59,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "SA EA SE EDRRUGUN NTE GOES ON cto ALE EE a MMSE A TAS a tp RS 아기어 hob So CU, NG a Re ay LAT Nae cee any +",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 7,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0026",
+   "ok": true,
+   "latency_ms": 3875,
+   "ocr_confidence": 33.02,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "+ os '@",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": null,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 5,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0027",
+   "ok": true,
+   "latency_ms": 18181,
+   "ocr_confidence": 28.99,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "000 0 0 기수 A Oe 0000 ener Sic ee",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0028",
+   "ok": true,
+   "latency_ms": 10169,
+   "ocr_confidence": 25.95,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "| = 사구 S EES 00 Ey 222 Se. (",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0029",
+   "ok": true,
+   "latency_ms": 3259,
+   "ocr_confidence": 32.11,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "pF UX OG imuaen nee eien se,",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0030",
+   "ok": true,
+   "latency_ms": 43957,
+   "ocr_confidence": 21.72,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "et A CUM A se at Mute i 터스, eo are . eS we vrwe totes 0, ee 이 aT re a 바시 게제 이아",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0031",
+   "ok": true,
+   "latency_ms": 2005,
+   "ocr_confidence": 39.71,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 24000.0,
+    "currency": null,
+    "vendor_name": "1 \"i tee 5 pte 호 :",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0032",
+   "ok": true,
+   "latency_ms": 2348,
+   "ocr_confidence": 36.76,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "~” 또 (가 이,",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0033",
+   "ok": true,
+   "latency_ms": 1247,
+   "ocr_confidence": 59.35,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 57500.0,
+    "currency": null,
+    "vendor_name": "| 지디 2h deg",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0034",
+   "ok": true,
+   "latency_ms": 1700,
+   "ocr_confidence": 58.47,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 283.0,
+    "currency": "KRW",
+    "vendor_name": "toms tnd",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.4,
+   "field_accuracy": 0.28,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0035",
+   "ok": true,
+   "latency_ms": 18550,
+   "ocr_confidence": 27.13,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "oak SU Fare 나 ° * ea Le MEST 이 아저 ve PN aE ae oe = weet Se HE gon",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0036",
+   "ok": true,
+   "latency_ms": 3322,
+   "ocr_confidence": 34.47,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "L 개 이 ~ fr 을 000 00 가 애처 Bee ee",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0037",
+   "ok": true,
+   "latency_ms": 3156,
+   "ocr_confidence": 37.86,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 7000.0,
+    "currency": null,
+    "vendor_name": "= ee 3 De Tas TITS",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0038",
+   "ok": true,
+   "latency_ms": 15558,
+   "ocr_confidence": 30.22,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "UE BGR Te 아이 00000 Fe 200 Cus i EE a gE Ba 에 내 이 Ty whe :",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0039",
+   "ok": true,
+   "latency_ms": 11500,
+   "ocr_confidence": 33.4,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "a - rr ae 오나 이 st . woe 나 Pp he TF 가오 이 이겨 7 제",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 5,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0040",
+   "ok": true,
+   "latency_ms": 3514,
+   "ocr_confidence": 39.32,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "my 나 ret Oe re Se 시 이게 ee 고 ㄴㄴ ㆍ 기 세 tf ㅇ 로 1! Be Se 이",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0041",
+   "ok": true,
+   "latency_ms": 2644,
+   "ocr_confidence": 52.38,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 2.36,
+    "currency": null,
+    "vendor_name": "a | 0243730773",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 11,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0042",
+   "ok": true,
+   "latency_ms": 3527,
+   "ocr_confidence": 41.47,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "EUR",
+    "vendor_name": "Me a eB Ste I ae ee ON a",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0043",
+   "ok": true,
+   "latency_ms": 2609,
+   "ocr_confidence": 38.12,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 9.0,
+    "currency": null,
+    "vendor_name": "ot er eo",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0044",
+   "ok": true,
+   "latency_ms": 18480,
+   "ocr_confidence": 28.99,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "000 0 0 기수 A Oe 0000 ener Sic ee",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0045",
+   "ok": true,
+   "latency_ms": 2127,
+   "ocr_confidence": 42.92,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": ", 」",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0046",
+   "ok": true,
+   "latency_ms": 991,
+   "ocr_confidence": 47.38,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "i 22,000",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0047",
+   "ok": true,
+   "latency_ms": 5675,
+   "ocr_confidence": 35.15,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "개 .",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0048",
+   "ok": true,
+   "latency_ms": 2366,
+   "ocr_confidence": 40.32,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "| 000 eg",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0049",
+   "ok": true,
+   "latency_ms": 1540,
+   "ocr_confidence": 24.7,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "fe Nasi CampurBali 0 에이 대은",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0050",
+   "ok": true,
+   "latency_ms": 1151,
+   "ocr_confidence": 47.1,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 26.0,
+    "currency": null,
+    "vendor_name": "; + Herat | Gt 1000",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0051",
+   "ok": true,
+   "latency_ms": 2029,
+   "ocr_confidence": 41.56,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "aan ad r’ ‘ aa mee 지이",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0052",
+   "ok": true,
+   "latency_ms": 4955,
+   "ocr_confidence": 26.54,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "La . ard meant re gh : “ ae ey Po ra",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0053",
+   "ok": true,
+   "latency_ms": 1701,
+   "ocr_confidence": 52.58,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": ": a var Y) 0 . , dase \\ |",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0054",
+   "ok": true,
+   "latency_ms": 5214,
+   "ocr_confidence": 26.32,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "이 이 100 0 -… 들 cae",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0055",
+   "ok": true,
+   "latency_ms": 4733,
+   "ocr_confidence": 31.57,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "a4 ty .",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0056",
+   "ok": true,
+   "latency_ms": 1284,
+   "ocr_confidence": 46.93,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "도전 \"세 Mie 0 0 이 6 ——,",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0057",
+   "ok": true,
+   "latency_ms": 2502,
+   "ocr_confidence": 41.51,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 288585.0,
+    "currency": null,
+    "vendor_name": "에헤 일터 세어 이",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0058",
+   "ok": true,
+   "latency_ms": 2467,
+   "ocr_confidence": 39.24,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "‘ aN .",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0059",
+   "ok": true,
+   "latency_ms": 63102,
+   "ocr_confidence": 18.3,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "PES SICA SER OG ile DEA Lr ode 새어 aT Re 가 TAA.",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 9,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0060",
+   "ok": true,
+   "latency_ms": 14628,
+   "ocr_confidence": 28.04,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "Sy Me Se Se LSS Tree Ri a wu BR LS",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0061",
+   "ok": true,
+   "latency_ms": 2033,
+   "ocr_confidence": 44.12,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 7.8,
+    "currency": null,
+    "vendor_name": "sol, qe (ee",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0062",
+   "ok": true,
+   "latency_ms": 4428,
+   "ocr_confidence": 33.49,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "Te 호 epee) a 400 ae lye tt ; , Y. Pe Wa ato oe rr en be",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0063",
+   "ok": true,
+   "latency_ms": 2314,
+   "ocr_confidence": 44.39,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "는 이 홀 : 보체 nen iain 인 .",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0064",
+   "ok": true,
+   "latency_ms": 1765,
+   "ocr_confidence": 42.43,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 20000.0,
+    "currency": null,
+    "vendor_name": "wy LS ie 후 (",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0065",
+   "ok": true,
+   "latency_ms": 9536,
+   "ocr_confidence": 28.83,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "Rept SAT ee",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0066",
+   "ok": true,
+   "latency_ms": 1639,
+   "ocr_confidence": 37.79,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "i",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0067",
+   "ok": true,
+   "latency_ms": 1510,
+   "ocr_confidence": 70.2,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "| 1 FAKET BERS 67,091",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0068",
+   "ok": true,
+   "latency_ms": 11901,
+   "ocr_confidence": 26.86,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "Be ag ala anche Boe Age",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0069",
+   "ok": true,
+   "latency_ms": 5022,
+   "ocr_confidence": 32.82,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "08",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0070",
+   "ok": true,
+   "latency_ms": 2185,
+   "ocr_confidence": 44.02,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "ta",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0071",
+   "ok": true,
+   "latency_ms": 2975,
+   "ocr_confidence": 34.84,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 20000.0,
+    "currency": null,
+    "vendor_name": "00000 reas ee ee ye : ;",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0072",
+   "ok": true,
+   "latency_ms": 1882,
+   "ocr_confidence": 53.91,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 36000.0,
+    "currency": null,
+    "vendor_name": "ee WAAR",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0073",
+   "ok": true,
+   "latency_ms": 1433,
+   "ocr_confidence": 48.53,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 20000.0,
+    "currency": null,
+    "vendor_name": "3 : ; ‘ Be. koe ; a",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0074",
+   "ok": true,
+   "latency_ms": 2759,
+   "ocr_confidence": 31.14,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "ny Pas Seat Begs",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0075",
+   "ok": true,
+   "latency_ms": 1919,
+   "ocr_confidence": 58.78,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 66500.0,
+    "currency": null,
+    "vendor_name": "점 가가 vga pen» og",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 5,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0076",
+   "ok": true,
+   "latency_ms": 8789,
+   "ocr_confidence": 26.07,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "eee Sr oh a ne a ae ae 인 오이소 배 a te me ot ar SP TER Oe Mae a my ae”",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0077",
+   "ok": true,
+   "latency_ms": 3327,
+   "ocr_confidence": 30.42,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "aa ; a 때 24",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0078",
+   "ok": true,
+   "latency_ms": 5769,
+   "ocr_confidence": 31.36,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "SET NC aOR tie PRU, SAMENESS 2 aCe CRE COIR JSR EE eee hs) Core",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0079",
+   "ok": true,
+   "latency_ms": 1323,
+   "ocr_confidence": 45.8,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "= pe * 000",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 7,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0080",
+   "ok": true,
+   "latency_ms": 2859,
+   "ocr_confidence": 35.93,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "Ein Ae oe INS th syns",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0081",
+   "ok": true,
+   "latency_ms": 2500,
+   "ocr_confidence": 31.5,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "*",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 5,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0082",
+   "ok": true,
+   "latency_ms": 3028,
+   "ocr_confidence": 37.77,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": "때 os . . 은 : ㅋ 호 oo an 수 은이 바이 오이 !",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0083",
+   "ok": true,
+   "latency_ms": 1474,
+   "ocr_confidence": 35.75,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 17000.0,
+    "currency": null,
+    "vendor_name": ": i * (i 나",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.4,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0084",
+   "ok": true,
+   "latency_ms": 1857,
+   "ocr_confidence": 56.39,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "—",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0085",
+   "ok": true,
+   "latency_ms": 48520,
+   "ocr_confidence": 27.1,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "INR",
+    "vendor_name": "Ripe Jy hue ene gh Re re vir Sega 0 a 0000 Ahn ee ae t Pate Tal a EON Fk, Megat Tey OTS UO gta Pp",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0086",
+   "ok": true,
+   "latency_ms": 4070,
+   "ocr_confidence": 34.88,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 26000.0,
+    "currency": "USD",
+    "vendor_name": "eae Bee ee a 더 Cm te ele 개 소스 of ey 토미 아이 eee 이그 Tee bees ' iq",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0087",
+   "ok": true,
+   "latency_ms": 1611,
+   "ocr_confidence": 52.0,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 29.0,
+    "currency": "EUR",
+    "vendor_name": ": : Ea | 3",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0088",
+   "ok": true,
+   "latency_ms": 1853,
+   "ocr_confidence": 63.55,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "line_items[0].amount",
+    "subtotal",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "line_item_math",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 170000.0,
+    "currency": null,
+    "vendor_name": "t 4, | 「",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.4,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0089",
+   "ok": true,
+   "latency_ms": 1364,
+   "ocr_confidence": 43.58,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "' i —a",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0090",
+   "ok": true,
+   "latency_ms": 4902,
+   "ocr_confidence": 30.31,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": "고세이 PT ag te I a bh pes BAe ES BARE",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0091",
+   "ok": true,
+   "latency_ms": 5607,
+   "ocr_confidence": 25.7,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": "So 오토 0 ee ae oF",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0092",
+   "ok": true,
+   "latency_ms": 11779,
+   "ocr_confidence": 29.74,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "USD",
+    "vendor_name": "ere ai coc",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0093",
+   "ok": true,
+   "latency_ms": 3569,
+   "ocr_confidence": 39.05,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "별 를",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0094",
+   "ok": true,
+   "latency_ms": 2436,
+   "ocr_confidence": 48.64,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 69.0,
+    "currency": "USD",
+    "vendor_name": "So ees 주 아아",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.4,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0095",
+   "ok": true,
+   "latency_ms": 1161,
+   "ocr_confidence": 50.79,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 30000.0,
+    "currency": null,
+    "vendor_name": "Gree",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0096",
+   "ok": true,
+   "latency_ms": 5069,
+   "ocr_confidence": 30.62,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "eR 스오) - Pe, 구애 0 to ee eas 나게 ik, a 서고 기 나여 ae kf",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0097",
+   "ok": true,
+   "latency_ms": 1314,
+   "ocr_confidence": 45.73,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 29000.0,
+    "currency": null,
+    "vendor_name": ". =\" “ys",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.2,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0098",
+   "ok": true,
+   "latency_ms": 5584,
+   "ocr_confidence": 24.3,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": "BARE Se eS SAS Re SEARS pap dene Pras st OS See ES SPS eee dtl dptet th",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0099",
+   "ok": true,
+   "latency_ms": 1979,
+   "ocr_confidence": 58.86,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "GBP",
+    "vendor_name": "Ws geersent 쥐 허 시엔 a",
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": null,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.25,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  }
+ ]
+}

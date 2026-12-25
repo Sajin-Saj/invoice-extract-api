@@ -1,0 +1,10 @@
+aws_region           = "ap-south-1"
+project_name         = "invoice-extract"
+environment          = "dev"
+alert_email          = "you@example.com"
+monthly_budget_limit = 25
+image_tag            = "latest"
+desired_count        = 1
+llm_model            = "openai/gpt-oss-120b"
+llm_base_url         = "https://api.groq.com/openai/v1"
+llm_api_key          = "set-via-TF_VAR_llm_api_key-or-terraform.tfvars (never commit)"

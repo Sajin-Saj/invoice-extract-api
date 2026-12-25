@@ -1,0 +1,914 @@
+{
+ "dataset": "cord",
+ "limit": 25,
+ "provider": "openai",
+ "model": "openai/gpt-oss-20b",
+ "generated_at": "2026-12-25T07:21:44.942261+00:00",
+ "wall_seconds": 302.9,
+ "summary": {
+  "n_receipts": 25,
+  "n_completed": 21,
+  "schema_valid_rate": 0.84,
+  "field_accuracy": 0.2657,
+  "total_accuracy": 0.1905,
+  "currency_accuracy": 0.381,
+  "item_count_accuracy": 0.2857,
+  "item_price_f1": 0.1884,
+  "item_description_f1": 0.2828,
+  "needs_review_rate": 1.0,
+  "arith_check_pass_rate": 0.5,
+  "mean_ocr_confidence": 40.2567,
+  "latency_ms_mean": 11078.0,
+  "latency_ms_p50": 5783,
+  "latency_ms_p95": 29583
+ },
+ "receipts": [
+  {
+   "id": "cord-0000",
+   "ok": true,
+   "latency_ms": 2783,
+   "ocr_confidence": 58.05,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "ocr",
+    "vendor_name"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 45500.0,
+    "currency": "KRW",
+    "vendor_name": "YY) Nap eee",
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": true,
+   "currency_ok": true,
+   "item_count_ok": false,
+   "item_price_f1": 0.8,
+   "item_description_f1": 0.8,
+   "field_accuracy": 0.72,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0001",
+   "ok": true,
+   "latency_ms": 4775,
+   "ocr_confidence": 28.66,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0002",
+   "ok": true,
+   "latency_ms": 7461,
+   "ocr_confidence": 49.54,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "ocr",
+    "vendor_name",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 20000.0,
+    "currency": "KRW",
+    "vendor_name": "자드.",
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": true,
+   "currency_ok": true,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.4,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0003",
+   "ok": true,
+   "latency_ms": 47081,
+   "ocr_confidence": 23.42,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0004",
+   "ok": true,
+   "latency_ms": 5801,
+   "ocr_confidence": 35.6,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "subtotal",
+    "ocr",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "KRW",
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 1.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0005",
+   "ok": false,
+   "error_code": "exception",
+   "error": "LLM HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m6wrwafqey2s1sbq7vyap29v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4200, Requested 4039. Please try again in 1.7925s. Need more tokens? Upgrade to Dev Tier today a",
+   "latency_ms": 19673
+  },
+  {
+   "id": "cord-0006",
+   "ok": true,
+   "latency_ms": 3995,
+   "ocr_confidence": 39.89,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "date_parseable",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 123900.0,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.4,
+   "field_accuracy": 0.08,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0007",
+   "ok": true,
+   "latency_ms": 6432,
+   "ocr_confidence": 35.45,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "subtotal",
+    "ocr",
+    "vendor_name",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "KRW",
+    "vendor_name": "Choco Devil",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 1.0,
+   "field_accuracy": 0.6,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0008",
+   "ok": false,
+   "error_code": "exception",
+   "error": "LLM HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m6wrwafqey2s1sbq7vyap29v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4152, Requested 4470. Please try again in 4.665s. Need more tokens? Upgrade to Dev Tier today at",
+   "latency_ms": 12975
+  },
+  {
+   "id": "cord-0009",
+   "ok": true,
+   "latency_ms": 10030,
+   "ocr_confidence": 25.88,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0010",
+   "ok": true,
+   "latency_ms": 4051,
+   "ocr_confidence": 39.62,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0011",
+   "ok": true,
+   "latency_ms": 3508,
+   "ocr_confidence": 61.5,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "subtotal",
+    "ocr",
+    "vendor_name"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 89100.0,
+    "currency": "IDR",
+    "vendor_name": "Sanbal Matah",
+    "invoice_date": null,
+    "n_items": 4
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.5,
+   "field_accuracy": 0.3,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 4
+  },
+  {
+   "id": "cord-0012",
+   "ok": true,
+   "latency_ms": 10133,
+   "ocr_confidence": 33.53,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0013",
+   "ok": true,
+   "latency_ms": 5699,
+   "ocr_confidence": 46.23,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "ocr",
+    "vendor_name"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 45500.0,
+    "currency": "KRW",
+    "vendor_name": "BULGOGI RICE",
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": true,
+   "currency_ok": true,
+   "item_count_ok": true,
+   "item_price_f1": 0.5,
+   "item_description_f1": 1.0,
+   "field_accuracy": 0.9,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0014",
+   "ok": true,
+   "latency_ms": 19259,
+   "ocr_confidence": 32.35,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 39600.0,
+    "currency": "IDR",
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0015",
+   "ok": true,
+   "latency_ms": 4203,
+   "ocr_confidence": 41.97,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "ocr",
+    "vendor_name",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 59400.0,
+    "currency": "IDR",
+    "vendor_name": "A Pepenero Pastel",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0016",
+   "ok": true,
+   "latency_ms": 15360,
+   "ocr_confidence": 31.33,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0017",
+   "ok": true,
+   "latency_ms": 34328,
+   "ocr_confidence": 18.02,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0018",
+   "ok": true,
+   "latency_ms": 3483,
+   "ocr_confidence": 60.55,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "date_parseable",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 100000.0,
+    "currency": "KRW",
+    "vendor_name": "meme em 뼈아 시네",
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": true,
+   "item_price_f1": 1.0,
+   "item_description_f1": 0.6667,
+   "field_accuracy": 0.7333,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0019",
+   "ok": true,
+   "latency_ms": 5783,
+   "ocr_confidence": 55.89,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "subtotal",
+    "total",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "date_parseable",
+    "subtotal_matches_items",
+    "total_adds_up",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": false,
+   "predicted": {
+    "total": 50000.0,
+    "currency": "KRW",
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 2
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": false,
+   "item_price_f1": 0.8,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.36,
+   "extras": {},
+   "n_expected_items": 3,
+   "n_predicted_items": 2
+  },
+  {
+   "id": "cord-0020",
+   "ok": true,
+   "latency_ms": 29583,
+   "ocr_confidence": 19.97,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "total",
+    "line_items",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "line_items_present",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": null,
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 0
+   },
+   "total_ok": false,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.0,
+   "extras": {},
+   "n_expected_items": 2,
+   "n_predicted_items": 0
+  },
+  {
+   "id": "cord-0021",
+   "ok": true,
+   "latency_ms": 5122,
+   "ocr_confidence": 63.98,
+   "needs_review": true,
+   "flagged_fields": [
+    "vendor_name",
+    "invoice_date",
+    "ocr"
+   ],
+   "checks_failed": [
+    "required_vendor_name",
+    "required_invoice_date",
+    "date_parseable",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date"
+   ],
+   "arith_total_passed": true,
+   "predicted": {
+    "total": 224908.0,
+    "currency": "IDR",
+    "vendor_name": null,
+    "invoice_date": null,
+    "n_items": 3
+   },
+   "total_ok": true,
+   "currency_ok": false,
+   "item_count_ok": false,
+   "item_price_f1": 0.8571,
+   "item_description_f1": 0.5714,
+   "field_accuracy": 0.4857,
+   "extras": {},
+   "n_expected_items": 4,
+   "n_predicted_items": 3
+  },
+  {
+   "id": "cord-0022",
+   "ok": true,
+   "latency_ms": 3769,
+   "ocr_confidence": 43.96,
+   "needs_review": true,
+   "flagged_fields": [
+    "invoice_date",
+    "total",
+    "subtotal",
+    "ocr",
+    "vendor_name",
+    "line_items"
+   ],
+   "checks_failed": [
+    "required_invoice_date",
+    "required_total",
+    "date_parseable",
+    "subtotal_matches_items",
+    "ocr_confidence",
+    "field_confidence_vendor_name",
+    "field_confidence_invoice_date",
+    "field_confidence_total",
+    "field_confidence_line_items"
+   ],
+   "arith_total_passed": null,
+   "predicted": {
+    "total": null,
+    "currency": "KRW",
+    "vendor_name": "RecVelvet Nutella",
+    "invoice_date": null,
+    "n_items": 1
+   },
+   "total_ok": false,
+   "currency_ok": true,
+   "item_count_ok": true,
+   "item_price_f1": 0.0,
+   "item_description_f1": 0.0,
+   "field_accuracy": 0.4,
+   "extras": {},
+   "n_expected_items": 1,
+   "n_predicted_items": 1
+  },
+  {
+   "id": "cord-0023",
+   "ok": false,
+   "error_code": "exception",
+   "error": "LLM HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m6wrwafqey2s1sbq7vyap29v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5777, Requested 3891. Please try again in 12.51s. Need more tokens? Upgrade to Dev Tier today at",
+   "latency_ms": 23100
+  },
+  {
+   "id": "cord-0024",
+   "ok": false,
+   "error_code": "exception",
+   "error": "LLM HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m6wrwafqey2s1sbq7vyap29v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3841, Requested 4608. Please try again in 3.3675s. Need more tokens? Upgrade to Dev Tier today a",
+   "latency_ms": 14510
+  }
+ ]
+}

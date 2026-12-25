@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+.env
+.pytest_cache
+__pycache__
+*.pyc
+data/cord
+data/synthetic
+data/uploads
+data/tessdata
+infra/terraform/.terraform
+docs
+tests
