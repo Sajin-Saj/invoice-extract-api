@@ -25,7 +25,7 @@ jobs:
         run: pip install -r requirements-dev.txt
 
       - name: Run test suite
-        run: pytest -q
+        run: python -m pytest -q
 
       - name: Offline evaluation smoke check (mock LLM + regex baseline, no API key)
         env:
